@@ -1,1 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoziequel Sabino Cirilo de Sousa | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #22c55e;
+      --accent-hover: #16a34a;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem;
+    }
+    header {
+      padding: 2.5rem 0 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.4rem; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-bottom: 1rem; }
+    .bio { color: var(--muted); max-width: 720px; margin-bottom: 1.25rem; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #052e16;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+    section { padding: 2.25rem 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.4rem; margin-bottom: 1.1rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 0.45rem; }
+    .card p { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.75rem; }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      background: rgba(34, 197, 94, 0.15);
+      color: #86efac;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      margin-right: 0.35rem;
+      margin-bottom: 0.35rem;
+    }
+    .card a { color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    ul { padding-left: 1.2rem; color: var(--muted); }
+    li { margin-bottom: 0.45rem; }
+    footer {
+      padding: 1.75rem 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Hoziequel Sabino Cirilo de Sousa</h1>
+      <div class="subtitle">AI &amp; Computer Vision Researcher | Python Developer | Educator &amp; Horticulture Trainer</div>
+      <p class="bio">
+        Combining a background in English Language education, agricultural/horticulture training, and machine learning
+        to build practical computer vision, data analysis, and software tools for agriculture and community needs in Timor-Leste.
+      </p>
+      <div class="btn-group">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn" href="https://huggingface.co/spaces/Hoziequel/Aplikasaun_1" target="_blank" rel="noopener">Hugging Face Demo</a>
+        <a class="btn" href="https://github.com/hoziequelsabinocirilodesousa-cpu" target="_blank" rel="noopener">GitHub Profile</a>
+      </div>
+    </header>
 
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Peanut &amp; Weed Semantic Segmentation (U-Net)</h3>
+          <p>3-class U-Net model trained in TensorFlow/Keras on field images of early-stage Forerai crops and Du'ut weeds, achieving 81% mIoU and 77% mDice.</p>
+          <span class="tag">TensorFlow/Keras</span><span class="tag">U-Net</span><span class="tag">Computer Vision</span><br />
+          <a href="https://huggingface.co/spaces/Hoziequel/Aplikasaun_1" target="_blank" rel="noopener">Open Interactive Demo →</a>
+        </div>
+
+        <div class="card">
+          <h3>Coconut &amp; Banana Quality Classification</h3>
+          <p>Image datasets and deep learning workflows for classifying coconut quality (MobileNetV2) and banana quality categories.</p>
+          <span class="tag">MobileNetV2</span><span class="tag">Python</span><span class="tag">Image Dataset</span>
+        </div>
+
+        <div class="card">
+          <h3>Vehicle Reservation &amp; Rental System</h3>
+          <p>Object-oriented Python application with interactive UI, JSON persistence, double-booking prevention, penalty calculation, and PDF transaction reports.</p>
+          <span class="tag">Python OOP</span><span class="tag">PDF Export</span><span class="tag">Colab</span>
+        </div>
+
+        <div class="card">
+          <h3>SEFOPE / DNEE Work Ready Pool EDA
